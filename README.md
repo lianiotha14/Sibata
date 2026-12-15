@@ -318,3 +318,13 @@ Repository ini dibuat untuk keperluan akademik dan pengembangan proyek mata kuli
 Fakultas Teknologi Informasi  
 Universitas Merdeka Malang  
 2026
+
+## 👥 Tim Pengembang
+
+| No. | Nama Akun GitHub | Peran |
+|---|---|---|
+| 1 | [lianiotha14](https://github.com/lianiotha14) | Project Owner |
+| 2 | [yastinkue97](https://github.com/yastinkue97) | Contributor |
+| 3 | [elisabetnio](https://github.com/elisabetnio) | Contributor |
+
+Seluruh anggota berkontribusi dalam pengembangan dan dokumentasi sistem SiBata.
