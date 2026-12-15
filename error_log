@@ -1,0 +1,110 @@
+[12-Dec-2026 23:59:05 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:08 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:08 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:09 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:09 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:09 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[12-Dec-2026 23:59:09 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:35 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:35 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:35 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:35 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:36 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:36 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:36 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:37 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:37 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:37 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:37 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:37 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:53 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:04:53 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:05:05 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:05:05 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 2
+[13-Dec-2026 00:07:13 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 3
+[13-Dec-2026 00:07:13 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 3
+[13-Dec-2026 00:07:20 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 3
+[13-Dec-2026 00:07:20 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 3
+[13-Dec-2026 00:07:36 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 3
+[13-Dec-2026 00:07:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 3
+[13-Dec-2026 00:10:36 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 3
+[13-Dec-2026 00:10:36 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/app.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/login.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/login.php on line 3
+[13-Dec-2026 00:11:56 Asia/Jakarta] PHP Warning:  require_once(/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/auth.php): Failed to open stream: No such file or directory in /home/samp6731/public_html/public_html/sibata/sibata/index.php on line 3
+[13-Dec-2026 00:11:56 Asia/Jakarta] PHP Fatal error:  Uncaught Error: Failed opening required '/home/samp6731/public_html/public_html/sibata/sibata/konfigurasi/auth.php' (include_path='.:/opt/alt/php84/usr/share/pear:/opt/alt/php84/usr/share/php:/usr/share/pear:/usr/share/php') in /home/samp6731/public_html/public_html/sibata/sibata/index.php:3
+Stack trace:
+#0 {main}
+  thrown in /home/samp6731/public_html/public_html/sibata/sibata/index.php on line 3
